@@ -1,6 +1,9 @@
 # tugerente-newsletter-img
 
-Repo público que solo aloja las imágenes de cada edición de "Gerente al día" (GitHub Pages), para que se vean en los correos de Kit. Lo llena `scripts/kit.py` del repo privado `~/GitHub/tugerente-newsletter`.
+## Para qué
+@TELOS.md
+
+Es la medida de todo trabajo en este repo: antes de proponer, decidir o escribir una regla, contrástalo con el TELOS y, si algo no le sirve o lo contradice, dilo.
 
 ## Layout
 
